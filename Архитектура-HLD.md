@@ -1,1 +1,1 @@
-выам
+[](https://github.com/user-attachments/assets/bdaacfd4-2078-4402-8aec-c18d51469b86)
