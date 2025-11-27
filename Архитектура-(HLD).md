@@ -1,4 +1,5 @@
-<img width="441" height="228" alt="Диаграмма drawio (1)" src="https://github.com/user-attachments/assets/02737b01-9084-4e63-9363-0db3c9dbd825" />
+<img width="441" height="271" alt="апм drawio" src="https://github.com/user-attachments/assets/cd9804b8-56b6-4315-960c-05e893d634f1" />
+
 
 ## Описание компонентов
 
