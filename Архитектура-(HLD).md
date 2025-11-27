@@ -1,5 +1,4 @@
-<img width="1024" height="1536" alt="Диаграмма" src="https://github.com/user-attachments/assets/9fc0fba3-353b-4356-aabb-08ad43d7fbf7" />
-
+[Диаграмма HLD.drawio](https://github.com/user-attachments/files/23785142/HLD.drawio)
 
 ## Описание компонентов
 
